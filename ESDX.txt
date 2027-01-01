@@ -1,4 +1,4 @@
-🇨🇳湖北电信,#genre#,DE=3
+🇨🇳湖北电信,#genre#
 湖北经视,http://yc770.cn:4022/rtp/239.69.1.41:9886
 湖北综合,http://yc770.cn:4022/rtp/239.69.1.42:9892
 湖北垄上,http://yc770.cn:4022/rtp/239.69.1.43:9898
@@ -469,8 +469,6 @@ CHC家庭影院,http://fn.zw901.com:55555/rtp/239.69.1.243:11100
 新动漫,http://fn.zw901.com:55555/rtp/239.69.1.187:10764
 湖南金鹰纪实,http://fn.zw901.com:55555/rtp/239.69.1.109:10292
 
-4K南国都市台,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=625e905c507ada3ba448431044224948&txTime=194d0c43cd7
-
 湖北广电,#genre#
 恩施综合,https://46240-live.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3328907803-0-0-321fd94de673ddac51716682fcb59297&extra_key=otZkd8cRloD44exAcfs76VOKG0XxTIC_6EDN2NNyydxkHXO7SomobKCJ5pmP3ccWbAiKKFTBhCrxNiU592hEpO7_524eRtN2aE93uigIzbz68_WjbTJH9RM4h_VYBFPtQVk6Kfup5BnPHGpZjWXVBr2fq_1u-rkYE98yQjb2gqU
 恩施公共,https://46240-live.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
@@ -544,6 +542,7 @@ CGTN,http://A/ku9/js/hbgd.js?id=cctvnews
 中国天气,http://A/ku9/js/hbgd.js?id=zgqx
 山东教育卫视,http://A/ku9/js/hbgd.js?id=sdjyws
 新唐人,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
+4K南国都市台,https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=625e905c507ada3ba448431044224948&txTime=194d0c43cd7
 
 央视网页,#genre#
 CCTV1,https://ysp.ximan.cc.cd/cctv1/playlist.m3u8
