@@ -4,6 +4,7 @@
 湖北垄上,http://yc770.cn:4022/rtp/239.69.1.43:9898
 湖北影视,http://yc770.cn:4022/rtp/239.69.1.204:10866
 湖北教育,http://yc770.cn:4022/rtp/239.69.1.206:10878
+CCTV4K,http://yc770.cn:4022/rtp/239.69.2.55:11484
 CCTV4K,http://yc770.cn:4022/rtp/239.69.1.111:10304
 北京卫视4K,http://yc770.cn:4022/rtp/239.69.2.22:11286
 四川卫视4K,http://yc770.cn:4022/rtp/239.69.2.39:11388
@@ -19,6 +20,7 @@ CCTV4K,http://yc770.cn:4022/rtp/239.69.1.111:10304
 重庆卫视4K,http://yc770.cn:4022/rtp/239.69.2.62:11526
 江西卫视4K,http://yc770.cn:4022/rtp/239.69.2.63:11532
 天津卫视4K,http://yc770.cn:4022/rtp/239.69.2.64:11538
+多彩文体4K,http://yc770.cn:4022/rtp/239.69.2.5:11184
 CCTV1,http://yc770.cn:4022/rtp/239.254.96.96:8550
 CCTV2,http://yc770.cn:4022/rtp/239.69.1.102:10250
 CCTV3,http://yc770.cn:4022/rtp/239.69.1.122:10370
@@ -96,6 +98,7 @@ CHC家庭影院,http://yc770.cn:4022/rtp/239.69.1.243:11100
 湖北垄上,http://vms007.x3322.net:5858/rtp/239.69.1.43:9898
 湖北影视,http://vms007.x3322.net:5858/rtp/239.69.1.204:10866
 湖北教育,http://vms007.x3322.net:5858/rtp/239.69.1.206:10878
+CCTV4K,http://vms007.x3322.net:5858/rtp/239.69.2.55:11484
 CCTV4K,http://vms007.x3322.net:5858/rtp/239.69.1.111:10304
 北京卫视4K,http://vms007.x3322.net:5858/rtp/239.69.2.22:11286
 四川卫视4K,http://vms007.x3322.net:5858/rtp/239.69.2.39:11388
@@ -111,6 +114,7 @@ CCTV4K,http://vms007.x3322.net:5858/rtp/239.69.1.111:10304
 重庆卫视4K,http://vms007.x3322.net:5858/rtp/239.69.2.62:11526
 江西卫视4K,http://vms007.x3322.net:5858/rtp/239.69.2.63:11532
 天津卫视4K,http://vms007.x3322.net:5858/rtp/239.69.2.64:11538
+多彩文体4K,http://vms007.x3322.net:5858/rtp/239.69.2.5:11184
 CCTV1,http://vms007.x3322.net:5858/rtp/239.254.96.96:8550
 CCTV2,http://vms007.x3322.net:5858/rtp/239.69.1.102:10250
 CCTV3,http://vms007.x3322.net:5858/rtp/239.69.1.122:10370
@@ -188,6 +192,7 @@ CHC家庭影院,http://vms007.x3322.net:5858/rtp/239.69.1.243:11100
 湖北垄上,http://mc.fxxkcar.com:7088/rtp/239.69.1.43:9898
 湖北影视,http://mc.fxxkcar.com:7088/rtp/239.69.1.204:10866
 湖北教育,http://mc.fxxkcar.com:7088/rtp/239.69.1.206:10878
+CCTV4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.55:11484
 CCTV4K,http://mc.fxxkcar.com:7088/rtp/239.69.1.111:10304
 北京卫视4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.22:11286
 四川卫视4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.39:11388
@@ -203,6 +208,7 @@ CCTV4K,http://mc.fxxkcar.com:7088/rtp/239.69.1.111:10304
 重庆卫视4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.62:11526
 江西卫视4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.63:11532
 天津卫视4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.64:11538
+多彩文体4K,http://mc.fxxkcar.com:7088/rtp/239.69.2.5:11184
 CCTV1,http://mc.fxxkcar.com:7088/rtp/239.253.152.96:8550
 CCTV2,http://mc.fxxkcar.com:7088/rtp/239.69.1.102:10250
 CCTV3,http://mc.fxxkcar.com:7088/rtp/239.69.1.122:10370
@@ -280,6 +286,7 @@ CHC家庭影院,http://mc.fxxkcar.com:7088/rtp/239.69.1.243:11100
 湖北垄上,http://www.luobu.top:3333/rtp/239.69.1.43:9898
 湖北影视,http://www.luobu.top:3333/rtp/239.69.1.204:10866
 湖北教育,http://www.luobu.top:3333/rtp/239.69.1.206:10878
+CCTV4K,http://www.luobu.top:3333/rtp/239.69.2.55:11484
 CCTV4K,http://www.luobu.top:3333/rtp/239.69.1.111:10304
 北京卫视4K,http://www.luobu.top:3333/rtp/239.69.2.22:11286
 四川卫视4K,http://www.luobu.top:3333/rtp/239.69.2.39:11388
@@ -295,6 +302,7 @@ CCTV4K,http://www.luobu.top:3333/rtp/239.69.1.111:10304
 重庆卫视4K,http://www.luobu.top:3333/rtp/239.69.2.62:11526
 江西卫视4K,http://www.luobu.top:3333/rtp/239.69.2.63:11532
 天津卫视4K,http://www.luobu.top:3333/rtp/239.69.2.64:11538
+多彩文体4K,http://www.luobu.top:3333/rtp/239.69.2.5:11184
 CCTV1,http://www.luobu.top:3333/rtp/239.254.96.96:8550
 CCTV2,http://www.luobu.top:3333/rtp/239.69.1.102:10250
 CCTV3,http://www.luobu.top:3333/rtp/239.69.1.122:10370
@@ -372,6 +380,7 @@ CHC家庭影院,http://www.luobu.top:3333/rtp/239.69.1.243:11100
 湖北垄上,http://fn.zw901.com:55555/rtp/239.69.1.43:9898
 湖北影视,http://fn.zw901.com:55555/rtp/239.69.1.204:10866
 湖北教育,http://fn.zw901.com:55555/rtp/239.69.1.206:10878
+CCTV4K,http://fn.zw901.com:55555/rtp/239.69.2.55:11484
 CCTV4K,http://fn.zw901.com:55555/rtp/239.69.1.111:10304
 北京卫视4K,http://fn.zw901.com:55555/rtp/239.69.2.22:11286
 四川卫视4K,http://fn.zw901.com:55555/rtp/239.69.2.39:11388
@@ -387,6 +396,7 @@ CCTV4K,http://fn.zw901.com:55555/rtp/239.69.1.111:10304
 重庆卫视4K,http://fn.zw901.com:55555/rtp/239.69.2.62:11526
 江西卫视4K,http://fn.zw901.com:55555/rtp/239.69.2.63:11532
 天津卫视4K,http://fn.zw901.com:55555/rtp/239.69.2.64:11538
+多彩文体4K,http://fn.zw901.com:55555/rtp/239.69.2.5:11184
 CCTV1,http://fn.zw901.com:55555/rtp/239.254.96.96:8550
 CCTV2,http://fn.zw901.com:55555/rtp/239.69.1.102:10250
 CCTV3,http://fn.zw901.com:55555/rtp/239.69.1.122:10370
@@ -533,33 +543,7 @@ CGTN,http://A/ku9/js/hbgd.js?id=cctvnews
 上海劲爆体育,http://A/ku9/js/hbgd.js?id=shjs
 中国天气,http://A/ku9/js/hbgd.js?id=zgqx
 山东教育卫视,http://A/ku9/js/hbgd.js?id=sdjyws
-
-四季台湾,#genre#
-寰宇新闻,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
-寰宇新闻,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
 新唐人,https://ntd02.akamaized.net/HD-NY/tracks-v3a1/mono.m3u8
-三立新闻,https://d2jc41c1shgcol.cloudfront.net/live/iNEWS/playlist.m3u8
-中天新闻,https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
-中天新闻,https://iptv.yang-1989.xyz/tw/4wnt93.m3u8
-东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
-中视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
-华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
-民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
-TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
-LIVE三立,https://d2jc41c1shgcol.cloudfront.net/live/setnewsrtmp/playlist.m3u8
-中天新闻,http://iactive-clink.com:8081/live/111ztxw.m3u8
-中天新闻,http://111.0.115.129:8081/live/000ztxw.m3u8
-中天新闻,http://safe.shanghairta.com:8081/live/000ztxw.m3u8
-中天新闻,http://hsjky.com.cn:8081/live/999ztxw.m3u8
-民視新聞,http://211.72.174.95:8117/0.ts
-台视新聞,https://live.wcetv.com/hls/m3u8/ttvnews.m3u8
-原視,https://hc9lby9bzw8zcar.wcetv.com/hls/titv.m3u8
-中視,http://211.72.174.95:8113/0.ts
-華視,http://211.72.174.95:8114/0.ts
-公視,http://211.72.174.95:8116/0.ts
-民視,http://211.72.174.95:8115/0.ts
-台視,http://211.72.174.95:8112/0.ts
-東森新聞,http://211.72.174.95:8138/0.ts
 
 央视网页,#genre#
 CCTV1,https://ysp.ximan.cc.cd/cctv1/playlist.m3u8
